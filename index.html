@@ -1,135 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> OS TENIS MAIS RAROS</title>
+    <title>Os Tênis Mais Raros</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200.
+    .700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
+
+    <!-- ===== CABEÇALHO ===== -->
     <header>
-<H1>CONHEÇA OS TÊNIS MAIS RAROS</H1>
-<p>Explore os tênis mais raros e lendários da história do streetwear e da cultura sneaker. 
-De edições limitadas milionárias até colaborações icônicas que marcaram gerações, descubra 
-os modelos mais desejados, exclusivos e difíceis de encontrar no mundo.</p>
+        <!-- ID #titulo-principal aplicado (seletor de id) -->
+        <h1 id="titulo-principal">Conheça os Tênis Mais Raros</h1>
+        <p>
+            Explore os tênis mais raros e lendários da história do streetwear e da cultura sneaker.
+            De edições limitadas milionárias até colaborações icônicas que marcaram gerações, descubra
+            os modelos mais desejados, exclusivos e difíceis de encontrar no mundo.
+        </p>
     </header>
-    <br>
+
     <hr>
 
-<!--COMEÇO MAIN-->
+    <!-- ===== MAIN ===== -->
     <main>
 
-        <!--LISTA ORDENADA-->
-<ol>
-<li>Nike Air Yeezy 1 Grammy Prototype</li>
-<p>O tênis usado por Kanye West no Grammy de 2008. Considerado um dos sneakers mais valiosos já vendidos.
+        <!-- Lista ordenada com classe .sneaker-item -->
+        <ol>
 
-Por que é raro?
-Protótipo único
-Primeira aparição pública da linha Yeezy
-Importância histórica gigantesca
-Valor
+            <!-- 1 -->
+            <!-- Classe .item-lista -->
+            <li class="item-lista">
+                <!-- Classe .sneaker-item -->
+                <div class="sneaker-item">
+                    <h2>Nike Air Yeezy 1 Grammy Prototype</h2>
+                    <p>
+                        O tênis usado por Kanye West no Grammy de 2008.
+                        Considerado um dos sneakers mais valiosos já vendidos.
+                    </p>
+                    <p><strong>Por que é raro?</strong></p>
+                    <p>Protótipo único — primeira aparição pública da linha Yeezy com importância histórica gigantesca.</p>
+                    <!-- Classe .destaque para o valor (seletor de classe) -->
+                    <p><span class="destaque">Valor: ~US$ 1,8 milhão</span></p>
+                    <img src="imagens/nikeairyeezy.jpg" alt="Nike Air Yeezy 1 Grammy Prototype" height="250">
+                    <br>
+                    <!-- Link interno para segunda página (EXTRA) -->
+                    <a href="index2.html">Saiba mais sobre o Air Yeezy 1 Grammy Prototype →</a>
+                </div>
+            </li>
 
-Foi vendido por cerca de US$ 1,8 milhão.</p>
-<img src="C:\Users\Davi\Desktop\htmlUnifil\imagens\nikeairyeezy.jpg" alt="nikeairyeezy">
-<br><br>
-<!--PÁGINA INTERNA-->
-<a href="C:\Users\Davi\Desktop\htmlUnifil\index2.html"> Saiba mais sobre o AIR YEEZY 1 GRAMMY PROTOTYPE</a>
+            <!-- 2 -->
+            <li class="item-lista">
+                <div class="sneaker-item">
+                    <h2>Nike MAG</h2>
+                    <p>
+                        Inspirado no tênis usado por Marty McFly em <em>Back to the Future Part II</em>.
+                    </p>
+                    <p><strong>Por que é raro?</strong></p>
+                    <p>Produção extremamente limitada — algumas versões possuem cadarço automático,
+                    tornando-se um item lendário da cultura pop.</p>
+                    <p><span class="destaque">Grande parte vendida em leilões beneficentes</span></p>
+                    <img src="imagens/nikeMAG.jpg" alt="Nike MAG" height="300">
+                </div>
+            </li>
 
-<!--quebra de linha-->
-<br><br><br>
+            <!-- 3 -->
+            <li class="item-lista">
+                <div class="sneaker-item">
+                    <h2>Louis Vuitton × Nike Air Force 1 by Virgil Abloh</h2>
+                    <p>
+                        Um dos collabs mais importantes da moda moderna, criado por Virgil Abloh.
+                    </p>
+                    <p><strong>Por que é raro?</strong></p>
+                    <p>Produção limitada unindo luxo e streetwear em nível histórico.
+                    O lançamento após a morte de Virgil aumentou ainda mais o valor.</p>
+                    <p><span class="destaque">Valor: centenas de milhares de dólares em leilões</span></p>
+                    <img src="imagens/nikeLVVA.png" alt="Louis Vuitton x Nike Air Force 1" height="250">
+                </div>
+            </li>
 
-<li>Nike MAG</li>
-<p>Inspirado no tênis usado por Marty McFly em Back to the Future Part II.
+            <!-- 4 -->
+            <li class="item-lista">
+                <div class="sneaker-item">
+                    <h2>Nike Dunk SB Paris</h2>
+                    <p>
+                        Considerado um dos Dunks mais raros já feitos.
+                    </p>
+                    <p><strong>Por que é raro?</strong></p>
+                    <p>Apenas cerca de 150 a 200 pares produzidos — cada par com estampa artística diferente,
+                    sendo o santo graal do skate e do streetwear.</p>
+                    <p><span class="destaque">Santo graal dos colecionadores</span></p>
+                    <img src="imagens/Nike-Dunk-SB-Low-Paris.avif" alt="Nike Dunk SB Low Paris" width="500">
+                </div>
+            </li>
 
-Por que é raro?
-Produção extremamente limitada
-Algumas versões possuem cadarço automático
-Item lendário da cultura pop
-Destaque
+            <!-- 5 -->
+            <li class="item-lista">
+                <div class="sneaker-item">
+                    <h2>Nike Dunk SB Freddy Krueger</h2>
+                    <p>
+                        Um dos sneakers mais raros e polêmicos já criados. Inspirado no visual do personagem
+                        Freddy Krueger, o modelo teve sua produção quase totalmente cancelada por questões
+                        de direitos autorais, fazendo com que poucos pares sobrevivessem.
+                    </p>
+                    <img src="imagens/dunkFREDDYKRUEGGER.jpg" alt="Nike Dunk SB Freddy Krueger" height="250">
 
-Grande parte das vendas foi feita em leilões beneficentes.</p>
-<img src="C:\Users\Davi\Desktop\htmlUnifil\imagens\nikeMAG.jpg" alt="nikeMAG" height="300px">
+                    <!-- Lista não ordenada com classe .lista-curiosidades (seletor de classe + estilização de lista) -->
+                    <ul class="lista-curiosidades">
+                        <li>Lançado originalmente em 2007 pela linha Nike SB</li>
+                        <li>Possui detalhes que simulam respingos de sangue na entressola</li>
+                        <li>Produção interrompida por problemas de direitos com a franquia <em>A Nightmare on Elm Street</em></li>
+                        <li>Considerado um dos designs mais criativos já feitos pela Nike SB</li>
+                    </ul>
+                </div>
+            </li>
 
-<!--quebra de linha-->
-<br><br><br>
+        </ol>
+        <!-- fim ol -->
 
-<li>Louis Vuitton x Nike Air Force 1 by Virgil Abloh</li>
-<p>Um dos collabs mais importantes da moda moderna, criado por Virgil Abloh.
+        <!-- Section do vídeo -->
+        <section class="section-video">
+            <h2>O Dunk Low Freddy Krueger que nunca foi lançado! *150 MIL*</h2>
+            <p>
+                Poucos tênis carregam uma história tão misteriosa e lendária quanto o Nike Dunk SB Freddy Krueger.
+                Inspirado no visual sombrio de Freddy Krueger, esse modelo se tornou um verdadeiro santo graal do mundo sneaker
+                após ter sua produção praticamente cancelada.
+            </p>
 
-Por que é raro?
-Produção limitada
-Luxo + streetwear em nível histórico
-Lançamento após a morte de Virgil aumentou ainda mais o valor
-Valor
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/lG7wxWPzj74?si=7YNlN47upwzmuxCV" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; 
+            encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+        </iframe>
+        </section>
 
-Alguns pares ultrapassaram centenas de milhares de dólares em leilões.</p>
-<img src="C:\Users\Davi\Desktop\htmlUnifil\imagens\nikeLVVA.png" alt="AF1LVVA" height="250px">
-
-<!--quebra de linha-->
-<br><br><br>
-
-<li>Nike Dunk SB Paris</li>
-<p>Considerado um dos Dunks mais raros já feitos.
-
-Por que é raro?
-Apenas cerca de 150 a 200 pares produzidos
-Cada par tinha estampa artística diferente
-Santo graal do skate/streetwear
-Cultura
-
-Extremamente valorizado entre colecionadores antigos.</p>
-<img src="C:\Users\Davi\Desktop\htmlUnifil\imagens\Nike-Dunk-SB-Low-Paris.avif" alt="Nike-Dunk-SB-Low-Paris" height="400px">
-
-<!--quebra de linha-->
-<br><br><br>
-
-<li>Nike Dunk SB Freddy Krueger</li>
-<p>Nike Dunk SB Freddy Krueger é um dos sneakers mais raros e polêmicos já criados. 
-    Inspirado no visual do personagem Freddy Krueger, o modelo teve sua produção quase totalmente cancelada 
-    por questões de direitos autorais, fazendo com que poucos pares sobrevivessem e se tornassem verdadeiros itens de colecionador.
-</p>
-<img src="C:\Users\Davi\Desktop\htmlUnifil\imagens\dunkFREDDYKRUEGGER.jpg" alt="dunkFREDDYKRUEGGER" height="200px">
-
-</ol>
-
-<!--LISTA NÃO ORDENADA-->
-<ul>
-<li>Lançado originalmente em 2007 pela linha Nike SB</li>
-<li>Possui detalhes que simulam respingos de sangue na entressola</li>
-<li>A produção foi interrompida por problemas de direitos autorais com a franquia A Nightmare on Elm Street</li>
-<li>Seu visual é considerado um dos designs mais criativos já feitos pela Nike SB</li>
-</ul>
- <section>
-    <h2>O DUNK LOW FREDDY KRUEGER QUE NUNCA FOI LANÇADO! *150 MIL*</h2>
-    <p>Poucos tênis carregam uma história tão misteriosa e lendária quanto o Nike Dunk SB Freddy Krueger. 
-Inspirado no visual sombrio de Freddy Krueger, esse modelo se tornou um verdadeiro santo graal do mundo sneaker 
-após ter sua produção praticamente cancelada. Neste vídeo, você vai descobrir por que esse Dunk é considerado um 
-dos tênis mais raros, polêmicos e desejados da história.</p>
-
-<iframe 
-width="560" 
-height="315" 
-src="https://www.youtube.com/embed/oNPca5DlyDY?autoplay=0&mute=0"
-title="YouTube video player" 
-frameborder="0" 
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen>
-</iframe>
- </section>
     </main>
-<!--FINAL MAIN -->
-    <br><br>
+    <!-- ===== FIM MAIN ===== -->
+
     <hr>
-<!--COMEÇO FOOTER-->
+
+    <!-- ===== RODAPÉ ===== -->
     <footer>
-<p>O universo sneaker vai muito além de moda — ele mistura história, cultura, música, esporte e exclusividade. 
-    Cada um desses modelos representa um momento marcante para o streetwear e para a cultura fashion mundial, 
-    transformando simples tênis em verdadeiras obras de coleção. Seja pelo design, pela raridade ou pelo impacto cultural,
-     esses sneakers continuam inspirando fãs e colecionadores ao redor do mundo, mantendo vivo o legado de algumas das
-      peças mais icônicas já criadas.</p>
+        <p id="rodape-texto">
+            O universo sneaker vai muito além de moda — ele mistura história, cultura, música, esporte e exclusividade.
+            Cada um desses modelos representa um momento marcante para o streetwear e para a cultura fashion mundial,
+            transformando simples tênis em verdadeiras obras de coleção. Seja pelo design, pela raridade ou pelo impacto cultural,
+            esses sneakers continuam inspirando fãs e colecionadores ao redor do mundo, mantendo vivo o legado de algumas das
+            peças mais icônicas já criadas.
+        </p>
+        <h3> DAVI MASSAKATSU © 2026</h3>
     </footer>
-<!--FINAL FOOTER-->
+    <!-- ===== FIM FOOTER ===== -->
+
 </body>
 </html>
